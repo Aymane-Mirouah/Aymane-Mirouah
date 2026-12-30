@@ -7,22 +7,6 @@
   <a href="mailto:aymanemirouah3@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
-
-## About Me | À Propos de Moi
-
-I am a Junior Developer focused on backend systems and web development. I enjoy building efficient, scalable applications and collaborating on team projects. Currently, I am deepening my expertise in Object-Oriented Programming (OOP) and database integration.
-
-Je suis un Développeur Junior passionné par le développement web et les systèmes backend. J'aime concevoir des applications performantes et collaborer sur des projets d'équipe. Actuellement, j'approfondis mes compétences en programmation orientée objet (POO) et en intégration de bases de données.
-
----
-
-##  What I'm Up To | Ce Que Je Fais Actuellement
-
-*   Building comprehensive web applications (such as e-commerce platforms), managing code repositories, and continuously learning new backend best practices.
-*   Développement d'applications web complètes (comme des plateformes e-commerce), gestion de code, et apprentissage continu des meilleures pratiques backend.
-
----
-
 ##  Languages & Tools | Langages et Outils
 
 <p align="left">
